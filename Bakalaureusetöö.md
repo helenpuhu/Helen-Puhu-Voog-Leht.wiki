@@ -1,3 +1,4 @@
+Veebilehe kujunduse loomine ning disainimalli rakendamine sisuhaldussüsteemile Voog
 # Wordify algne avalehe mall
 [Siin asub Wordify algne struktuur](https://github.com/helenpuhu/Wordify)
 
